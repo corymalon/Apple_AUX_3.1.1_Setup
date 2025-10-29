@@ -158,7 +158,7 @@ then
             cp /tmp/porttools/port-tools/rmdir /bin
 
             # Cleanup
-            rm -r /tmp/pottools
+            rm -r /tmp/porttools
 
 
             # Installing Sys_stuff
@@ -200,7 +200,7 @@ then
             mkdir /tmp/pine
             cp /opt/jagubox/Utilities/pine-3.95-aux.tar.gz /tmp/pine
             cd /tmp/pine
-            gzip -dc pine-3.95-aux.bin.tar.gz | tar xvfmo -
+            gzip -dc pine-3.95-aux.tar.gz | tar xvfmo -
             cp /tmp/pine/pine-3.95-aux/bin/pico /usr/bin
             ln -s /usr/bin/pico /usr/bin/nano
             rm -r /tmp/pine
@@ -214,6 +214,7 @@ then
             cd /tmp/GNUmake
             gzip -dc GNUmake-3.74.tar.gz | tar xvfmo -
             cp /tmp/GNUmake/make-3.74/GNUmake /usr/bin
+            rm -r /tmp/GNUmake
 
             # Update Telnet client/server
             echo ""
